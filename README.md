@@ -1,16 +1,32 @@
-# React + Vite
+# Weather Checker by city name | React + TailwindCSS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean Weather Checker built using React and TailwindCSS with Open Weather API.
 
-Currently, two official plugins are available:
+### Languages used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* React: The structure of the web page.
 
-## React Compiler
+* TailwindCSS: To fetch modern styles to clean look.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Installation
 
-## Expanding the ESLint configuration
+1. Clone this repository to your local machine
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+``````git clone https://github.com/awizp/react-weather-checker.git``````
+
+2. Open the folder and Run ```npm install``` for install debendencies.
+
+3. Run ```npm run dev``` to run the application in your local host.
+
+### Screenshot
+
+![Webpage Design](https://github.com/awizp/react-weather-checker/blob/main/public/design.png)
+
+### Live Demo
+
+https://awizp-react-weather-checker.netlify.app/
+
+### Contribution
+
+If you'd like to contribute to this project, feel free to fork the repository, make your changes, and create a pull request. Your contributions are welcome!
+
